@@ -5,8 +5,6 @@ Data Science & Analytics student at Adana Alparslan Türkeş Science and Technol
 ### 🔭 Currently
 - Learning Python and R for data analysis
 - Building foundations in statistics and linear algebra
-- Working on my first finance data project (coming soon)
-
 ### 🛠 Tools
 Python · R · Jupyter · Git
 
