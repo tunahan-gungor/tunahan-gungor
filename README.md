@@ -9,4 +9,4 @@ Data Science & Analytics student at Adana Alparslan Türkeş Science and Technol
 Python · R · Jupyter · Git
 
 ### 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/tunahangungor)
+[LinkedIn](https://www.linkedin.com/in/tunahan-g%C3%BCng%C3%B6r-6a4b4a455/)
