@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Tunahan 👋
 
-<!--
-**tunahan-gungor/tunahan-gungor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Science & Analytics student at Adana Alparslan Türkeş Science and Technology University, working toward becoming a data scientist with a focus on **finance**.
 
-Here are some ideas to get you started:
+### 🔭 Currently
+- Learning Python and R for data analysis
+- Building foundations in statistics and linear algebra
+- Working on my first finance data project (coming soon)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tools
+Python · R · Jupyter · Git
+
+### 📫 Connect
+[LinkedIn](https://www.linkedin.com/in/tunahangungor)
